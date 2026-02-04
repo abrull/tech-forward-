@@ -1,0 +1,388 @@
+{
+  "sections": {
+    "hero": {
+      "type": "rich-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "AI Implementation Services",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Harness the power of AI to transform your business",
+            "heading_size": "hxxl"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>From intelligent chatbots to predictive analytics, we help you implement AI solutions that automate workflows, enhance decision-making, and create competitive advantages.</p>"
+          }
+        },
+        "buttons": {
+          "type": "button",
+          "settings": {
+            "button_label": "Get Started",
+            "button_link": "#ContactForm",
+            "button_style_secondary": false,
+            "button_label_2": "View Case Studies",
+            "button_link_2": "/pages/customer-stories",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "text",
+        "buttons"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "services": {
+      "type": "multicolumn",
+      "blocks": {
+        "chatbots": {
+          "type": "column",
+          "settings": {
+            "title": "AI Chatbots & Assistants",
+            "text": "<p>Deploy intelligent conversational AI that handles customer inquiries 24/7, qualifies leads, and provides personalized support—reducing response times by up to 80%.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "automation": {
+          "type": "column",
+          "settings": {
+            "title": "Workflow Automation",
+            "text": "<p>Eliminate repetitive tasks with AI-powered automation. From document processing to data entry, we build systems that work tirelessly so your team can focus on high-value work.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "analytics": {
+          "type": "column",
+          "settings": {
+            "title": "Predictive Analytics",
+            "text": "<p>Make data-driven decisions with AI models that forecast trends, identify opportunities, and help you stay ahead of the competition with actionable insights.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "personalization": {
+          "type": "column",
+          "settings": {
+            "title": "Personalization Engines",
+            "text": "<p>Deliver tailored experiences at scale. Our AI-driven personalization increases engagement, conversion rates, and customer lifetime value across all touchpoints.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "chatbots",
+        "automation",
+        "analytics",
+        "personalization"
+      ],
+      "settings": {
+        "title": "AI Solutions We Deliver",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": false,
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "features": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Built on leading AI platforms",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We leverage the most powerful AI technologies available—including OpenAI GPT-4, Anthropic Claude, LangChain, and custom machine learning models—to deliver solutions tailored to your unique needs.</p>",
+            "text_style": "body"
+          }
+        },
+        "text_2": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>OpenAI & GPT Integration</strong> — Cutting-edge language models<br/><strong>Custom ML Models</strong> — Purpose-built for your data<br/><strong>LangChain & RAG</strong> — Knowledge-powered applications<br/><strong>Computer Vision</strong> — Image and video analysis</p>",
+            "text_style": "body"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Discuss Your Project",
+            "button_link": "#ContactForm",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "text_2",
+        "button"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "benefits": {
+      "type": "multicolumn",
+      "blocks": {
+        "benefit1": {
+          "type": "column",
+          "settings": {
+            "title": "Reduce Operational Costs",
+            "text": "<p>Automate repetitive tasks and processes to significantly cut labor costs while improving accuracy and consistency across your operations.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "benefit2": {
+          "type": "column",
+          "settings": {
+            "title": "Scale Without Limits",
+            "text": "<p>AI systems handle increased workload without proportional cost increases, allowing you to scale operations efficiently as your business grows.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "benefit3": {
+          "type": "column",
+          "settings": {
+            "title": "24/7 Availability",
+            "text": "<p>Unlike human workers, AI systems never sleep. Provide round-the-clock service, support, and processing without overtime costs.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "benefit4": {
+          "type": "column",
+          "settings": {
+            "title": "Data-Driven Decisions",
+            "text": "<p>Leverage AI analytics to uncover patterns and insights hidden in your data, enabling smarter strategic decisions backed by evidence.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "benefit5": {
+          "type": "column",
+          "settings": {
+            "title": "Enhanced Customer Experience",
+            "text": "<p>Deliver personalized, instant responses and recommendations that delight customers and build lasting loyalty.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "benefit6": {
+          "type": "column",
+          "settings": {
+            "title": "Competitive Advantage",
+            "text": "<p>Stay ahead of competitors by adopting AI early. Those who embrace AI now will define their industries for years to come.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "benefit1",
+        "benefit2",
+        "benefit3",
+        "benefit4",
+        "benefit5",
+        "benefit6"
+      ],
+      "settings": {
+        "title": "Why Invest in AI?",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": false,
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "process": {
+      "type": "collapsible-content",
+      "blocks": {
+        "step1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "AI Opportunity Assessment",
+            "icon": "clipboard",
+            "row_content": "<p>We analyze your business processes, data assets, and goals to identify the highest-impact AI opportunities. You'll receive a detailed report with ROI projections and implementation recommendations.</p>",
+            "page": ""
+          }
+        },
+        "step2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Solution Design & Prototyping",
+            "icon": "pencil",
+            "row_content": "<p>Our team designs the optimal AI architecture and creates working prototypes to validate the approach. You'll see tangible results before committing to full development.</p>",
+            "page": ""
+          }
+        },
+        "step3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Development & Training",
+            "icon": "check_mark",
+            "row_content": "<p>We build your AI solution with rigorous testing and train models on your specific data. Security and privacy are built in from day one.</p>",
+            "page": ""
+          }
+        },
+        "step4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Integration & Deployment",
+            "icon": "truck",
+            "row_content": "<p>Seamless integration with your existing systems and workflows. We handle deployment, monitoring setup, and comprehensive team training.</p>",
+            "page": ""
+          }
+        },
+        "step5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Continuous Improvement",
+            "icon": "star",
+            "row_content": "<p>AI gets better with feedback. We continuously monitor performance, refine models, and optimize your system to deliver increasing value over time.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "step1",
+        "step2",
+        "step3",
+        "step4",
+        "step5"
+      ],
+      "settings": {
+        "caption": "Our AI Implementation Process",
+        "heading": "From concept to production in weeks",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "scheme-2",
+        "container_color_scheme": "scheme-1",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_first",
+        "desktop_image_width": "medium",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "cta": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready to unlock AI for your business?",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Book a free AI opportunity assessment with our team. We'll identify the best AI use cases for your business and provide a clear path to implementation.</p>"
+          }
+        },
+        "buttons": {
+          "type": "button",
+          "settings": {
+            "button_label": "Book Your Assessment",
+            "button_link": "#ContactForm",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "buttons"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "contact": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "Let's discuss your AI project",
+        "heading_size": "h1",
+        "color_scheme": "scheme-1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "services",
+    "features",
+    "benefits",
+    "process",
+    "cta",
+    "contact"
+  ]
+}

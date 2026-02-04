@@ -1,0 +1,388 @@
+{
+  "sections": {
+    "hero": {
+      "type": "rich-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "App Development Services",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Custom applications built to solve real business problems",
+            "heading_size": "hxxl"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>From mobile apps to enterprise software, we build custom applications that streamline operations, delight users, and give you a competitive edge.</p>"
+          }
+        },
+        "buttons": {
+          "type": "button",
+          "settings": {
+            "button_label": "Discuss Your App",
+            "button_link": "#ContactForm",
+            "button_style_secondary": false,
+            "button_label_2": "See Our Work",
+            "button_link_2": "/pages/customer-stories",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "text",
+        "buttons"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "services": {
+      "type": "multicolumn",
+      "blocks": {
+        "mobile": {
+          "type": "column",
+          "settings": {
+            "title": "Mobile App Development",
+            "text": "<p>Native and cross-platform mobile applications for iOS and Android. We build apps that users love with React Native, Flutter, and native technologies.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "saas": {
+          "type": "column",
+          "settings": {
+            "title": "SaaS Applications",
+            "text": "<p>Cloud-based software solutions with subscription billing, multi-tenancy, and scalable architecture. Turn your idea into a profitable SaaS business.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "enterprise": {
+          "type": "column",
+          "settings": {
+            "title": "Enterprise Software",
+            "text": "<p>Custom enterprise applications that digitize workflows, integrate systems, and boost productivity across your organization.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "integrations": {
+          "type": "column",
+          "settings": {
+            "title": "API & Integrations",
+            "text": "<p>Connect your systems with robust APIs and third-party integrations. We build bridges between your tools to create seamless workflows.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "mobile",
+        "saas",
+        "enterprise",
+        "integrations"
+      ],
+      "settings": {
+        "title": "Application Development Services",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": false,
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "approach": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "User-centered design meets robust engineering",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Great apps start with deep user understanding. We combine UX research, iterative design, and agile development to create applications that users actually want to use—and keep coming back to.</p>",
+            "text_style": "body"
+          }
+        },
+        "text_2": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>User Research</strong> — Understanding real user needs<br/><strong>Iterative Design</strong> — Prototypes and user testing<br/><strong>Agile Development</strong> — Fast, flexible delivery<br/><strong>Continuous Improvement</strong> — Data-driven optimization</p>",
+            "text_style": "body"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Start Your Project",
+            "button_link": "#ContactForm",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "text_2",
+        "button"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "capabilities": {
+      "type": "multicolumn",
+      "blocks": {
+        "cap1": {
+          "type": "column",
+          "settings": {
+            "title": "Cross-Platform Development",
+            "text": "<p>Build once, deploy everywhere. Our cross-platform expertise means faster time to market and lower development costs without sacrificing quality.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "cap2": {
+          "type": "column",
+          "settings": {
+            "title": "Cloud Infrastructure",
+            "text": "<p>Scalable, reliable cloud architecture on AWS, Google Cloud, or Azure. Auto-scaling, load balancing, and 99.9% uptime guarantees.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "cap3": {
+          "type": "column",
+          "settings": {
+            "title": "Real-Time Features",
+            "text": "<p>Instant messaging, live updates, and real-time collaboration. We build responsive applications that keep users engaged and informed.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "cap4": {
+          "type": "column",
+          "settings": {
+            "title": "Offline Functionality",
+            "text": "<p>Apps that work without internet. Local data storage and smart syncing ensure your users stay productive anywhere.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "cap5": {
+          "type": "column",
+          "settings": {
+            "title": "Push Notifications",
+            "text": "<p>Re-engage users with targeted, personalized notifications. We implement smart notification strategies that drive action without annoying users.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "cap6": {
+          "type": "column",
+          "settings": {
+            "title": "Analytics & Insights",
+            "text": "<p>Understand how users interact with your app. We integrate comprehensive analytics so you can make data-driven product decisions.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "cap1",
+        "cap2",
+        "cap3",
+        "cap4",
+        "cap5",
+        "cap6"
+      ],
+      "settings": {
+        "title": "Technical Capabilities",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": false,
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "process": {
+      "type": "collapsible-content",
+      "blocks": {
+        "step1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Discovery & Planning",
+            "icon": "clipboard",
+            "row_content": "<p>We dive deep into your business needs, user personas, and technical requirements. This phase produces a detailed product roadmap and technical specification.</p>",
+            "page": ""
+          }
+        },
+        "step2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "UX Design & Prototyping",
+            "icon": "pencil",
+            "row_content": "<p>Our designers create user flows, wireframes, and interactive prototypes. We validate designs with real users before development begins.</p>",
+            "page": ""
+          }
+        },
+        "step3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Agile Development",
+            "icon": "check_mark",
+            "row_content": "<p>Two-week sprints with regular demos keep you involved and informed. You'll see working software from week one and can provide feedback throughout.</p>",
+            "page": ""
+          }
+        },
+        "step4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Quality Assurance",
+            "icon": "eye",
+            "row_content": "<p>Automated testing, manual QA, and security audits ensure your app is bulletproof. We test on real devices across platforms and edge cases.</p>",
+            "page": ""
+          }
+        },
+        "step5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Launch & Iteration",
+            "icon": "truck",
+            "row_content": "<p>We handle app store submissions, deployment, and launch marketing support. Post-launch, we analyze usage data and iterate based on real feedback.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "step1",
+        "step2",
+        "step3",
+        "step4",
+        "step5"
+      ],
+      "settings": {
+        "caption": "Our Development Process",
+        "heading": "From idea to app store",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "scheme-2",
+        "container_color_scheme": "scheme-1",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_first",
+        "desktop_image_width": "medium",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "cta": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Have an app idea?",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Let's turn your vision into reality. Book a free consultation to discuss your app concept and get expert guidance on the best path forward.</p>"
+          }
+        },
+        "buttons": {
+          "type": "button",
+          "settings": {
+            "button_label": "Book a Consultation",
+            "button_link": "#ContactForm",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "buttons"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "contact": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "Tell us about your app project",
+        "heading_size": "h1",
+        "color_scheme": "scheme-1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "services",
+    "approach",
+    "capabilities",
+    "process",
+    "cta",
+    "contact"
+  ]
+}
