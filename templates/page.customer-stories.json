@@ -1,0 +1,430 @@
+{
+  "sections": {
+    "hero": {
+      "type": "rich-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Customer Success Stories",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Real results for real businesses",
+            "heading_size": "hxxl"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Discover how we've helped companies across industries transform their operations, delight their customers, and accelerate their growth with AI and custom technology solutions.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "case-study-1": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "AI Automation — E-Commerce"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "RetailCo: 80% faster customer response times",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>RetailCo was struggling with overwhelming customer service demand during peak seasons. We implemented an AI-powered customer service system that handles routine inquiries automatically while seamlessly escalating complex issues to human agents.</p>",
+            "text_style": "body"
+          }
+        },
+        "text_2": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Results:</strong><br/>• 80% reduction in average response time<br/>• 45% decrease in support ticket volume<br/>• 32% improvement in customer satisfaction scores<br/>• $500K annual savings in support costs</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "text",
+        "text_2"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "case-study-2": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Web Development — Finance"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "FinanceFlow: 10x traffic capacity with zero downtime",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>FinanceFlow's legacy platform couldn't handle their rapid growth. We rebuilt their customer portal from the ground up using modern cloud architecture, delivering a blazing-fast experience that scales automatically with demand.</p>",
+            "text_style": "body"
+          }
+        },
+        "text_2": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Results:</strong><br/>• 10x increase in concurrent user capacity<br/>• 3-second average page load reduced to 0.4 seconds<br/>• 99.99% uptime since launch<br/>• 28% increase in customer engagement</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "text",
+        "text_2"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-2",
+        "color_scheme": "scheme-2",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "case-study-3": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "App Development — Healthcare"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "MedTrack: Patient engagement app with 4.8-star rating",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A healthcare startup needed a HIPAA-compliant mobile app to help patients manage their care plans. We delivered a user-friendly app that connects patients with providers, tracks medications, and sends smart reminders.</p>",
+            "text_style": "body"
+          }
+        },
+        "text_2": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Results:</strong><br/>• 50,000+ active users in first 6 months<br/>• 4.8-star rating on App Store and Google Play<br/>• 67% improvement in medication adherence<br/>• Featured by Apple in \"Apps We Love\"</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "text",
+        "text_2"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "case-study-4": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Shopify Development — Fashion"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "StyleBrand: 156% increase in online revenue",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A growing fashion brand was limited by their out-of-the-box Shopify theme. We created a custom theme with advanced product visualization, personalized recommendations, and seamless checkout experience.</p>",
+            "text_style": "body"
+          }
+        },
+        "text_2": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Results:</strong><br/>• 156% increase in online revenue year-over-year<br/>• 43% improvement in conversion rate<br/>• 62% reduction in cart abandonment<br/>• 2.1x increase in average order value</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "text",
+        "text_2"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-2",
+        "color_scheme": "scheme-2",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "testimonials": {
+      "type": "multicolumn",
+      "blocks": {
+        "testimonial1": {
+          "type": "column",
+          "settings": {
+            "title": "\"Transformed our operations\"",
+            "text": "<p>The AI solutions Tech Forward implemented have fundamentally changed how we work. Tasks that took hours now happen in seconds. I can't imagine going back.</p><p><strong>Jennifer Walsh</strong><br/>COO, RetailCo</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "testimonial2": {
+          "type": "column",
+          "settings": {
+            "title": "\"True technical partners\"",
+            "text": "<p>Most agencies just build what you ask for. Tech Forward challenged our assumptions, suggested better approaches, and delivered something far better than we imagined.</p><p><strong>David Kim</strong><br/>Founder, MedTrack</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "testimonial3": {
+          "type": "column",
+          "settings": {
+            "title": "\"Worth every penny\"",
+            "text": "<p>The ROI on our investment was clear within three months. The e-commerce platform they built pays for itself many times over. Absolutely recommend.</p><p><strong>Maria Santos</strong><br/>CEO, StyleBrand</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "testimonial1",
+        "testimonial2",
+        "testimonial3"
+      ],
+      "settings": {
+        "title": "What our clients say",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": true,
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "industries": {
+      "type": "multicolumn",
+      "blocks": {
+        "ind1": {
+          "type": "column",
+          "settings": {
+            "title": "E-Commerce & Retail",
+            "text": "<p>Custom storefronts, AI-powered personalization, inventory management, and omnichannel solutions for modern retail.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "ind2": {
+          "type": "column",
+          "settings": {
+            "title": "Financial Services",
+            "text": "<p>Secure fintech applications, automated compliance, fraud detection, and customer portals for banks and financial institutions.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "ind3": {
+          "type": "column",
+          "settings": {
+            "title": "Healthcare",
+            "text": "<p>HIPAA-compliant patient apps, telemedicine platforms, clinical workflow automation, and healthcare analytics.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "ind4": {
+          "type": "column",
+          "settings": {
+            "title": "SaaS & Technology",
+            "text": "<p>Product development, platform scaling, API integrations, and AI features for software companies at any stage.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "ind1",
+        "ind2",
+        "ind3",
+        "ind4"
+      ],
+      "settings": {
+        "title": "Industries we serve",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": false,
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "cta": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready to write your success story?",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Join the companies who have transformed their businesses with Tech Forward. Let's discuss how we can help you achieve similar results.</p>"
+          }
+        },
+        "buttons": {
+          "type": "button",
+          "settings": {
+            "button_label": "Start Your Project",
+            "button_link": "#ContactForm",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "buttons"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "contact": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "Let's discuss your project",
+        "heading_size": "h1",
+        "color_scheme": "scheme-1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "case-study-1",
+    "case-study-2",
+    "case-study-3",
+    "case-study-4",
+    "testimonials",
+    "industries",
+    "cta",
+    "contact"
+  ]
+}

@@ -6,7 +6,7 @@
         "caption": {
           "type": "caption",
           "settings": {
-            "caption": "Tech consulting for modern teams",
+            "caption": "AI & Technology Consulting",
             "text_style": "subtitle",
             "text_size": "medium"
           }
@@ -14,24 +14,24 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "AI implementation, automation, and commerce builds that scale.",
+            "heading": "Transform your business with AI-powered solutions",
             "heading_size": "hxxl"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>We help growth-focused companies design, build, and optimize AI-powered workflows, ecommerce platforms, and custom applications with measurable ROI.<\/p>"
+            "text": "<p>We help ambitious companies design, build, and scale AI automations, custom web applications, and digital experiences that drive measurable growth.</p>"
           }
         },
         "buttons": {
           "type": "button",
           "settings": {
-            "button_label": "Book a strategy call",
+            "button_label": "Book a Strategy Call",
             "button_link": "#ContactForm",
             "button_style_secondary": false,
-            "button_label_2": "View services",
-            "button_link_2": "#shopify-section-services",
+            "button_label_2": "Explore Services",
+            "button_link_2": "#services",
             "button_style_secondary_2": true
           }
         }
@@ -47,8 +47,32 @@
         "content_alignment": "center",
         "color_scheme": "scheme-3",
         "full_width": true,
-        "padding_top": 84,
-        "padding_bottom": 84
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "trusted-by": {
+      "type": "rich-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Trusted by innovative teams worldwide",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "small"
+          }
+        }
+      },
+      "block_order": [
+        "caption"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 40
       }
     },
     "services": {
@@ -57,49 +81,49 @@
         "ai": {
           "type": "column",
           "settings": {
-            "title": "AI Implementation",
-            "text": "<p>Strategy, model selection, and deployment for copilots, personalization, and forecasting.<\/p>",
-            "link_label": "",
-            "link": ""
+            "title": "AI Automations",
+            "text": "<p>Deploy intelligent automations that streamline operations, enhance decision-making, and unlock new revenue streams with custom AI solutions.</p>",
+            "link_label": "Learn more",
+            "link": "/pages/ai-services"
           }
         },
-        "automation": {
+        "web": {
           "type": "column",
           "settings": {
-            "title": "Automation & Integrations",
-            "text": "<p>Workflow automation with APIs, no-code tools, and data pipelines that remove manual work.<\/p>",
-            "link_label": "",
-            "link": ""
+            "title": "Web Development",
+            "text": "<p>Build high-performance websites and e-commerce platforms with modern technologies that convert visitors into customers.</p>",
+            "link_label": "Learn more",
+            "link": "/pages/web-development"
           }
         },
-        "commerce": {
+        "apps": {
           "type": "column",
           "settings": {
-            "title": "Ecommerce & App Builds",
-            "text": "<p>Shopify theme and app builds, storefront migrations, and performance optimization.<\/p>",
-            "link_label": "",
-            "link": ""
+            "title": "App Development",
+            "text": "<p>Create powerful custom applications and mobile solutions that solve complex business challenges and delight users.</p>",
+            "link_label": "Learn more",
+            "link": "/pages/app-development"
           }
         },
         "data": {
           "type": "column",
           "settings": {
-            "title": "Product & Data Strategy",
-            "text": "<p>Analytics, experimentation, and roadmaps that align teams, KPIs, and customer value.<\/p>",
-            "link_label": "",
-            "link": ""
+            "title": "Data & Analytics",
+            "text": "<p>Transform raw data into actionable insights with advanced analytics, dashboards, and predictive modeling that drive growth.</p>",
+            "link_label": "Learn more",
+            "link": "#ContactForm"
           }
         }
       },
       "block_order": [
         "ai",
-        "automation",
-        "commerce",
+        "web",
+        "apps",
         "data"
       ],
       "settings": {
-        "title": "Services built for scale",
-        "heading_size": "h2",
+        "title": "Solutions built for scale",
+        "heading_size": "h1",
         "image_width": "third",
         "image_ratio": "adapt",
         "columns_desktop": 4,
@@ -108,19 +132,261 @@
         "button_label": "",
         "button_link": "",
         "swipe_on_mobile": false,
-        "color_scheme": "scheme-2",
+        "color_scheme": "scheme-1",
         "columns_mobile": "1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "why-us": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Why choose Tech Forward?",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We're not just developers—we're strategic partners invested in your success. Our team combines deep technical expertise with business acumen to deliver solutions that actually move the needle.</p>",
+            "text_style": "body"
+          }
+        },
+        "text_2": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>End-to-end delivery:</strong> From strategy to deployment and beyond<br/><strong>Proven methodology:</strong> Agile sprints with measurable milestones<br/><strong>Transparent pricing:</strong> No surprises, just results</p>",
+            "text_style": "body"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "See our work",
+            "button_link": "/pages/customer-stories",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "text_2",
+        "button"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-2",
+        "color_scheme": "scheme-2",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "stats": {
+      "type": "multicolumn",
+      "blocks": {
+        "stat1": {
+          "type": "column",
+          "settings": {
+            "title": "150+",
+            "text": "<p>Projects delivered successfully across industries</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "stat2": {
+          "type": "column",
+          "settings": {
+            "title": "40%",
+            "text": "<p>Average efficiency gain for AI automation clients</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "stat3": {
+          "type": "column",
+          "settings": {
+            "title": "98%",
+            "text": "<p>Client satisfaction rate with ongoing partnerships</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "stat4": {
+          "type": "column",
+          "settings": {
+            "title": "24/7",
+            "text": "<p>Support and monitoring for critical systems</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "stat1",
+        "stat2",
+        "stat3",
+        "stat4"
+      ],
+      "settings": {
+        "title": "Results that speak for themselves",
+        "heading_size": "h2",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": false,
+        "color_scheme": "scheme-3",
+        "columns_mobile": "2",
         "padding_top": 60,
         "padding_bottom": 60
       }
     },
-    "proof": {
+    "process": {
+      "type": "collapsible-content",
+      "blocks": {
+        "discover": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "1. Discovery & Strategy",
+            "icon": "clipboard",
+            "row_content": "<p>We start with deep-dive workshops to understand your business, challenges, and goals. Through stakeholder interviews and data analysis, we identify high-impact opportunities and create a prioritized roadmap with clear ROI projections.</p>",
+            "page": ""
+          }
+        },
+        "design": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "2. Design & Architecture",
+            "icon": "pencil",
+            "row_content": "<p>Our team designs scalable solutions with user experience at the forefront. We create detailed technical specifications, wireframes, and prototypes—getting your buy-in before writing a single line of code.</p>",
+            "page": ""
+          }
+        },
+        "build": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "3. Build & Integrate",
+            "icon": "check_mark",
+            "row_content": "<p>Using agile methodology, we build in focused sprints with regular demos. Seamless integration with your existing systems is prioritized, with comprehensive testing at every stage to ensure quality.</p>",
+            "page": ""
+          }
+        },
+        "launch": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "4. Launch & Optimize",
+            "icon": "truck",
+            "row_content": "<p>We manage the deployment process end-to-end, with thorough training for your team. Post-launch, we monitor performance metrics and continuously optimize based on real-world data and feedback.</p>",
+            "page": ""
+          }
+        },
+        "support": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "5. Support & Scale",
+            "icon": "star",
+            "row_content": "<p>Our partnership doesn't end at launch. We provide ongoing support, maintenance, and strategic guidance to help you scale your solutions as your business grows and technology evolves.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "discover",
+        "design",
+        "build",
+        "launch",
+        "support"
+      ],
+      "settings": {
+        "caption": "How we work",
+        "heading": "A proven process for delivering results",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "scheme-1",
+        "container_color_scheme": "scheme-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_first",
+        "desktop_image_width": "medium",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "testimonials": {
+      "type": "multicolumn",
+      "blocks": {
+        "testimonial1": {
+          "type": "column",
+          "settings": {
+            "title": "\"Game-changing results\"",
+            "text": "<p>Tech Forward transformed our customer service with AI chatbots. Response times dropped 80% and customer satisfaction scores are at an all-time high.</p><p><strong>Sarah Chen</strong><br/>VP Operations, RetailCo</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "testimonial2": {
+          "type": "column",
+          "settings": {
+            "title": "\"True partners in growth\"",
+            "text": "<p>The custom web platform they built handles 10x our previous traffic without breaking a sweat. Their team genuinely cares about our success.</p><p><strong>Marcus Johnson</strong><br/>CTO, FinanceFlow</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "testimonial3": {
+          "type": "column",
+          "settings": {
+            "title": "\"Exceeded expectations\"",
+            "text": "<p>From concept to launch in 8 weeks, with a product that our users love. The Tech Forward team delivered beyond what we thought possible.</p><p><strong>Elena Rodriguez</strong><br/>Founder, HealthTech Startup</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "testimonial1",
+        "testimonial2",
+        "testimonial3"
+      ],
+      "settings": {
+        "title": "What our clients say",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "Read more stories",
+        "button_link": "/pages/customer-stories",
+        "swipe_on_mobile": true,
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "tech-stack": {
       "type": "rich-text",
       "blocks": {
         "caption": {
           "type": "caption",
           "settings": {
-            "caption": "Outcomes",
+            "caption": "Our Technology Stack",
             "text_style": "caption-with-letter-spacing",
             "text_size": "small"
           }
@@ -128,14 +394,14 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Outcome-driven delivery, not vanity demos.",
+            "heading": "Built with modern, scalable technologies",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>We focus on measurable impact: faster response times, fewer manual steps, higher conversion, and cleaner data for decision-making.<\/p>"
+            "text": "<p>We leverage cutting-edge technologies including OpenAI, Claude, LangChain, Python, React, Next.js, Node.js, Shopify, AWS, Google Cloud, and more. Our tech-agnostic approach means we always choose the right tool for your specific needs.</p>"
           }
         }
       },
@@ -149,78 +415,73 @@
         "content_alignment": "center",
         "color_scheme": "scheme-1",
         "full_width": true,
-        "padding_top": 52,
-        "padding_bottom": 52
+        "padding_top": 60,
+        "padding_bottom": 60
       }
     },
-    "process": {
-      "type": "collapsible-content",
+    "cta": {
+      "type": "rich-text",
       "blocks": {
-        "discover": {
-          "type": "collapsible_row",
+        "heading": {
+          "type": "heading",
           "settings": {
-            "heading": "Discover & scope",
-            "icon": "clipboard",
-            "row_content": "<p>Stakeholder workshops, data review, and opportunity mapping to define ROI-focused initiatives.<\/p>",
-            "page": ""
+            "heading": "Ready to transform your business?",
+            "heading_size": "h1"
           }
         },
-        "build": {
-          "type": "collapsible_row",
+        "text": {
+          "type": "text",
           "settings": {
-            "heading": "Build & integrate",
-            "icon": "check_mark",
-            "row_content": "<p>Rapid prototypes, secure integrations, and production-ready builds aligned to your stack.<\/p>",
-            "page": ""
+            "text": "<p>Let's discuss how AI and custom technology solutions can accelerate your growth. Book a free strategy call with our team.</p>"
           }
         },
-        "optimize": {
-          "type": "collapsible_row",
+        "buttons": {
+          "type": "button",
           "settings": {
-            "heading": "Optimize & scale",
-            "icon": "star",
-            "row_content": "<p>Monitoring, iteration, and team enablement to keep improving outcomes after launch.<\/p>",
-            "page": ""
+            "button_label": "Schedule a Call",
+            "button_link": "#ContactForm",
+            "button_style_secondary": false,
+            "button_label_2": "View Our Work",
+            "button_link_2": "/pages/customer-stories",
+            "button_style_secondary_2": true
           }
         }
       },
       "block_order": [
-        "discover",
-        "build",
-        "optimize"
+        "heading",
+        "text",
+        "buttons"
       ],
       "settings": {
-        "caption": "Our process",
-        "heading": "Clarity to launch in focused sprints.",
-        "heading_size": "h1",
-        "heading_alignment": "center",
-        "layout": "none",
-        "color_scheme": "scheme-2",
-        "container_color_scheme": "scheme-1",
-        "open_first_collapsible_row": true,
-        "image_ratio": "adapt",
-        "desktop_layout": "image_first",
-        "desktop_image_width": "medium",
-        "padding_top": 52,
-        "padding_bottom": 64
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
       }
     },
     "contact": {
       "type": "contact-form",
       "settings": {
-        "heading": "Let's build your next system",
+        "heading": "Let's build something great together",
         "heading_size": "h1",
         "color_scheme": "scheme-1",
-        "padding_top": 60,
+        "padding_top": 72,
         "padding_bottom": 72
       }
     }
   },
   "order": [
     "hero",
+    "trusted-by",
     "services",
-    "proof",
+    "why-us",
+    "stats",
     "process",
+    "testimonials",
+    "tech-stack",
+    "cta",
     "contact"
   ]
 }

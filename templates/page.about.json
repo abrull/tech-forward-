@@ -1,0 +1,349 @@
+{
+  "sections": {
+    "hero": {
+      "type": "rich-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "About Tech Forward",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "We build technology that moves businesses forward",
+            "heading_size": "hxxl"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Tech Forward is a technology consulting firm specializing in AI implementation, custom web development, and application building for growth-focused companies.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "mission": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Mission",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We believe every business deserves access to transformative technology. Our mission is to bridge the gap between cutting-edge AI capabilities and practical business applications that deliver measurable results.</p>",
+            "text_style": "body"
+          }
+        },
+        "text_2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We're not just developers—we're strategic partners who take the time to understand your business, identify high-impact opportunities, and deliver solutions that actually move the needle.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "text_2"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "values": {
+      "type": "multicolumn",
+      "blocks": {
+        "value1": {
+          "type": "column",
+          "settings": {
+            "title": "Results Over Everything",
+            "text": "<p>We're laser-focused on delivering measurable business outcomes. Every project is evaluated by the real impact it creates—not just the technology we deploy.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "value2": {
+          "type": "column",
+          "settings": {
+            "title": "Radical Transparency",
+            "text": "<p>No black boxes, no surprises. We communicate clearly about timelines, costs, challenges, and progress. You'll always know exactly where your project stands.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "value3": {
+          "type": "column",
+          "settings": {
+            "title": "Continuous Learning",
+            "text": "<p>Technology evolves rapidly, and so do we. Our team constantly explores new tools, techniques, and best practices to deliver cutting-edge solutions.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "value4": {
+          "type": "column",
+          "settings": {
+            "title": "Partnership Mindset",
+            "text": "<p>We're invested in your long-term success, not just the current project. We build relationships that last and systems that scale as your business grows.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "value1",
+        "value2",
+        "value3",
+        "value4"
+      ],
+      "settings": {
+        "title": "Our Values",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": false,
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "approach": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Approach",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We follow a proven methodology that balances speed with quality. Our agile approach means you'll see working software early and often, with plenty of opportunities to provide feedback and steer the direction.</p>",
+            "text_style": "body"
+          }
+        },
+        "text_2": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Discovery First:</strong> Deep understanding before building<br/><strong>Iterative Development:</strong> Working software in weeks, not months<br/><strong>Built for Scale:</strong> Architecture that grows with you<br/><strong>Knowledge Transfer:</strong> Your team learns alongside us</p>",
+            "text_style": "body"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "See How We Work",
+            "button_link": "/pages/customer-stories",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "text_2",
+        "button"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "expertise": {
+      "type": "multicolumn",
+      "blocks": {
+        "exp1": {
+          "type": "column",
+          "settings": {
+            "title": "AI & Machine Learning",
+            "text": "<p>GPT-4, Claude, LangChain, custom ML models, computer vision, natural language processing, and predictive analytics.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "exp2": {
+          "type": "column",
+          "settings": {
+            "title": "Web Technologies",
+            "text": "<p>React, Next.js, Vue.js, Node.js, Python, Ruby on Rails, and modern JavaScript/TypeScript development.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "exp3": {
+          "type": "column",
+          "settings": {
+            "title": "E-Commerce Platforms",
+            "text": "<p>Shopify, Shopify Plus, Hydrogen, headless commerce, custom storefronts, and omnichannel solutions.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "exp4": {
+          "type": "column",
+          "settings": {
+            "title": "Cloud & Infrastructure",
+            "text": "<p>AWS, Google Cloud, Azure, Vercel, serverless architecture, DevOps, and CI/CD pipelines.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "exp5": {
+          "type": "column",
+          "settings": {
+            "title": "Mobile Development",
+            "text": "<p>React Native, Flutter, iOS, Android, progressive web apps, and cross-platform solutions.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "exp6": {
+          "type": "column",
+          "settings": {
+            "title": "Data & Analytics",
+            "text": "<p>Data pipelines, business intelligence, dashboards, data warehousing, and real-time analytics.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "exp1",
+        "exp2",
+        "exp3",
+        "exp4",
+        "exp5",
+        "exp6"
+      ],
+      "settings": {
+        "title": "Our Technical Expertise",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": false,
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "cta": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready to work together?",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Let's discuss how we can help transform your business with AI and custom technology solutions.</p>"
+          }
+        },
+        "buttons": {
+          "type": "button",
+          "settings": {
+            "button_label": "Get in Touch",
+            "button_link": "#ContactForm",
+            "button_style_secondary": false,
+            "button_label_2": "View Our Work",
+            "button_link_2": "/pages/customer-stories",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "buttons"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "contact": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "Start a conversation",
+        "heading_size": "h1",
+        "color_scheme": "scheme-1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "mission",
+    "values",
+    "approach",
+    "expertise",
+    "cta",
+    "contact"
+  ]
+}

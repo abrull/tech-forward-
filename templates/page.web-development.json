@@ -1,0 +1,388 @@
+{
+  "sections": {
+    "hero": {
+      "type": "rich-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Web Development Services",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Websites that drive growth and convert visitors",
+            "heading_size": "hxxl"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>From high-converting e-commerce stores to sophisticated web applications, we build digital experiences that combine stunning design with powerful functionality.</p>"
+          }
+        },
+        "buttons": {
+          "type": "button",
+          "settings": {
+            "button_label": "Start Your Project",
+            "button_link": "#ContactForm",
+            "button_style_secondary": false,
+            "button_label_2": "View Our Portfolio",
+            "button_link_2": "/pages/customer-stories",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "text",
+        "buttons"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "services": {
+      "type": "multicolumn",
+      "blocks": {
+        "shopify": {
+          "type": "column",
+          "settings": {
+            "title": "Shopify Development",
+            "text": "<p>Custom Shopify themes, apps, and integrations that elevate your e-commerce business. We're Shopify experts who understand what it takes to drive sales.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "custom": {
+          "type": "column",
+          "settings": {
+            "title": "Custom Web Applications",
+            "text": "<p>Full-stack development for complex business needs. We build scalable, secure web applications using React, Next.js, Node.js, and modern cloud infrastructure.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "headless": {
+          "type": "column",
+          "settings": {
+            "title": "Headless Commerce",
+            "text": "<p>Blazing-fast storefronts with unlimited flexibility. We implement headless architectures that combine the best CMS, commerce, and front-end technologies.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "migration": {
+          "type": "column",
+          "settings": {
+            "title": "Platform Migrations",
+            "text": "<p>Seamless migration from legacy platforms to modern solutions. We preserve your SEO, data integrity, and customer experience throughout the transition.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "shopify",
+        "custom",
+        "headless",
+        "migration"
+      ],
+      "settings": {
+        "title": "Web Development Services",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": false,
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "tech-stack": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Modern technology, proven results",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We use cutting-edge technologies and best practices to build websites that are fast, secure, and built to scale. Every project is optimized for performance and SEO from the ground up.</p>",
+            "text_style": "body"
+          }
+        },
+        "text_2": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Front-end:</strong> React, Next.js, Vue.js, Tailwind CSS<br/><strong>Back-end:</strong> Node.js, Python, Ruby on Rails<br/><strong>E-commerce:</strong> Shopify, Shopify Plus, Hydrogen<br/><strong>Infrastructure:</strong> AWS, Vercel, Cloudflare</p>",
+            "text_style": "body"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Discuss Your Project",
+            "button_link": "#ContactForm",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "text_2",
+        "button"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "features": {
+      "type": "multicolumn",
+      "blocks": {
+        "feature1": {
+          "type": "column",
+          "settings": {
+            "title": "Performance Optimized",
+            "text": "<p>Sub-second load times, Core Web Vitals optimization, and mobile-first design ensure your site ranks well and converts better.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "feature2": {
+          "type": "column",
+          "settings": {
+            "title": "SEO Built-In",
+            "text": "<p>Technical SEO best practices from the start—structured data, semantic HTML, optimized meta tags, and search-friendly architecture.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "feature3": {
+          "type": "column",
+          "settings": {
+            "title": "Conversion Focused",
+            "text": "<p>Every design decision is guided by data and UX best practices. We build sites that turn visitors into customers and customers into advocates.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "feature4": {
+          "type": "column",
+          "settings": {
+            "title": "Accessible & Inclusive",
+            "text": "<p>WCAG-compliant websites that work for everyone. Accessibility isn't an afterthought—it's built into our development process.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "feature5": {
+          "type": "column",
+          "settings": {
+            "title": "Secure by Design",
+            "text": "<p>Enterprise-grade security practices protect your business and customer data. SSL, secure authentication, and regular security audits.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "feature6": {
+          "type": "column",
+          "settings": {
+            "title": "Scalable Architecture",
+            "text": "<p>Built to handle traffic spikes and business growth. From startup to enterprise, our solutions scale with your success.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "feature1",
+        "feature2",
+        "feature3",
+        "feature4",
+        "feature5",
+        "feature6"
+      ],
+      "settings": {
+        "title": "Built for success",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": false,
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "process": {
+      "type": "collapsible-content",
+      "blocks": {
+        "step1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Discovery & Strategy",
+            "icon": "clipboard",
+            "row_content": "<p>We start by understanding your business goals, target audience, and competitive landscape. This informs our strategy for design, functionality, and technical architecture.</p>",
+            "page": ""
+          }
+        },
+        "step2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Design & Prototyping",
+            "icon": "pencil",
+            "row_content": "<p>Our designers create stunning, conversion-optimized layouts. You'll review wireframes and high-fidelity mockups before any development begins.</p>",
+            "page": ""
+          }
+        },
+        "step3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Development",
+            "icon": "check_mark",
+            "row_content": "<p>Our engineers bring designs to life with clean, maintainable code. Regular demos keep you informed and involved throughout the build process.</p>",
+            "page": ""
+          }
+        },
+        "step4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Testing & QA",
+            "icon": "eye",
+            "row_content": "<p>Rigorous testing across devices and browsers ensures flawless performance. We test functionality, performance, security, and accessibility.</p>",
+            "page": ""
+          }
+        },
+        "step5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Launch & Support",
+            "icon": "truck",
+            "row_content": "<p>Smooth deployment with minimal downtime. Post-launch, we provide training, documentation, and ongoing support to ensure your success.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "step1",
+        "step2",
+        "step3",
+        "step4",
+        "step5"
+      ],
+      "settings": {
+        "caption": "Our Development Process",
+        "heading": "From concept to launch",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "scheme-2",
+        "container_color_scheme": "scheme-1",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_first",
+        "desktop_image_width": "medium",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "cta": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready to build something amazing?",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Let's discuss your web project. Whether you need a new site, a redesign, or custom development, we're here to help you succeed online.</p>"
+          }
+        },
+        "buttons": {
+          "type": "button",
+          "settings": {
+            "button_label": "Start Your Project",
+            "button_link": "#ContactForm",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "buttons"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "contact": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "Get a free project estimate",
+        "heading_size": "h1",
+        "color_scheme": "scheme-1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "services",
+    "tech-stack",
+    "features",
+    "process",
+    "cta",
+    "contact"
+  ]
+}
