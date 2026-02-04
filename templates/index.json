@@ -1,171 +1,226 @@
 {
   "sections": {
-    "image_banner": {
-      "type": "image-banner",
+    "hero": {
+      "type": "rich-text",
       "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Tech consulting for modern teams",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Image banner",
-            "heading_size": "h0"
+            "heading": "AI implementation, automation, and commerce builds that scale.",
+            "heading_size": "hxxl"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "Give customers details about the banner image(s) or content on the template.",
-            "text_style": "body"
+            "text": "<p>We help growth-focused companies design, build, and optimize AI-powered workflows, ecommerce platforms, and custom applications with measurable ROI.<\/p>"
           }
         },
-        "button": {
-          "type": "buttons",
+        "buttons": {
+          "type": "button",
           "settings": {
-            "button_label_1": "Shop all",
-            "button_link_1": "shopify://collections/all",
-            "button_style_secondary_1": true,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
+            "button_label": "Book a strategy call",
+            "button_link": "#ContactForm",
+            "button_style_secondary": false,
+            "button_label_2": "View services",
+            "button_link_2": "#shopify-section-services",
+            "button_style_secondary_2": true
           }
         }
       },
       "block_order": [
+        "caption",
         "heading",
         "text",
-        "button"
+        "buttons"
       ],
       "settings": {
-        "image_overlay_opacity": 40,
-        "image_height": "large",
-        "desktop_content_position": "bottom-center",
-        "show_text_box": false,
-        "desktop_content_alignment": "center",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
         "color_scheme": "scheme-3",
-        "mobile_content_alignment": "center",
-        "stack_images_on_mobile": false,
-        "show_text_below": false
+        "full_width": true,
+        "padding_top": 84,
+        "padding_bottom": 84
       }
     },
-    "rich_text": {
+    "services": {
+      "type": "multicolumn",
+      "blocks": {
+        "ai": {
+          "type": "column",
+          "settings": {
+            "title": "AI Implementation",
+            "text": "<p>Strategy, model selection, and deployment for copilots, personalization, and forecasting.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "automation": {
+          "type": "column",
+          "settings": {
+            "title": "Automation & Integrations",
+            "text": "<p>Workflow automation with APIs, no-code tools, and data pipelines that remove manual work.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "commerce": {
+          "type": "column",
+          "settings": {
+            "title": "Ecommerce & App Builds",
+            "text": "<p>Shopify theme and app builds, storefront migrations, and performance optimization.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "data": {
+          "type": "column",
+          "settings": {
+            "title": "Product & Data Strategy",
+            "text": "<p>Analytics, experimentation, and roadmaps that align teams, KPIs, and customer value.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "ai",
+        "automation",
+        "commerce",
+        "data"
+      ],
+      "settings": {
+        "title": "Services built for scale",
+        "heading_size": "h2",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": false,
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "proof": {
       "type": "rich-text",
       "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Outcomes",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "small"
+          }
+        },
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Talk about your brand",
+            "heading": "Outcome-driven delivery, not vanity demos.",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.<\/p>"
+            "text": "<p>We focus on measurable impact: faster response times, fewer manual steps, higher conversion, and cleaner data for decision-making.<\/p>"
           }
         }
       },
       "block_order": [
+        "caption",
         "heading",
         "text"
       ],
       "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
         "color_scheme": "scheme-1",
         "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 0
+        "padding_top": 52,
+        "padding_bottom": 52
       }
     },
-    "featured_collection": {
-      "type": "featured-collection",
-      "settings": {
-        "title": "Featured products",
-        "heading_size": "h2",
-        "collection": "all",
-        "products_to_show": 8,
-        "columns_desktop": 4,
-        "color_scheme": "scheme-1",
-        "show_view_all": false,
-        "swipe_on_mobile": false,
-        "image_ratio": "adapt",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "columns_mobile": "2",
-        "padding_top": 28,
-        "padding_bottom": 36
-      }
-    },
-    "video": {
-      "type": "video",
-      "settings": {
-        "heading": "",
-        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
-        "heading_size": "h1",
-        "description": "",
-        "full_width": false,
-        "color_scheme": "scheme-1",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "multicolumn": {
-      "type": "multicolumn",
+    "process": {
+      "type": "collapsible-content",
       "blocks": {
-        "column1": {
-          "type": "column",
+        "discover": {
+          "type": "collapsible_row",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
-            "link_label": "",
-            "link": ""
+            "heading": "Discover & scope",
+            "icon": "clipboard",
+            "row_content": "<p>Stakeholder workshops, data review, and opportunity mapping to define ROI-focused initiatives.<\/p>",
+            "page": ""
           }
         },
-        "column2": {
-          "type": "column",
+        "build": {
+          "type": "collapsible_row",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
-            "link_label": "",
-            "link": ""
+            "heading": "Build & integrate",
+            "icon": "check_mark",
+            "row_content": "<p>Rapid prototypes, secure integrations, and production-ready builds aligned to your stack.<\/p>",
+            "page": ""
           }
         },
-        "column3": {
-          "type": "column",
+        "optimize": {
+          "type": "collapsible_row",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
-            "link_label": "",
-            "link": ""
+            "heading": "Optimize & scale",
+            "icon": "star",
+            "row_content": "<p>Monitoring, iteration, and team enablement to keep improving outcomes after launch.<\/p>",
+            "page": ""
           }
         }
       },
       "block_order": [
-        "column1",
-        "column2",
-        "column3"
+        "discover",
+        "build",
+        "optimize"
       ],
       "settings": {
-        "title": "",
+        "caption": "Our process",
+        "heading": "Clarity to launch in focused sprints.",
         "heading_size": "h1",
-        "image_width": "third",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "scheme-2",
+        "container_color_scheme": "scheme-1",
+        "open_first_collapsible_row": true,
         "image_ratio": "adapt",
-        "columns_desktop": 3,
-        "column_alignment": "center",
-        "background_style": "none",
-        "button_label": "",
-        "button_link": "",
-        "swipe_on_mobile": false,
+        "desktop_layout": "image_first",
+        "desktop_image_width": "medium",
+        "padding_top": 52,
+        "padding_bottom": 64
+      }
+    },
+    "contact": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "Let's build your next system",
+        "heading_size": "h1",
         "color_scheme": "scheme-1",
-        "columns_mobile": "1",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 60,
+        "padding_bottom": 72
       }
     }
   },
   "order": [
-    "image_banner",
-    "rich_text",
-    "featured_collection",
-    "video",
-    "multicolumn"
+    "hero",
+    "services",
+    "proof",
+    "process",
+    "contact"
   ]
 }

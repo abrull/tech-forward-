@@ -8,10 +8,10 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "Welcome to our store",
+            "text": "AI, automation, and ecommerce consulting - Book a discovery call.",
             "text_alignment": "center",
-            "color_scheme": "scheme-1",
-            "link": ""
+            "color_scheme": "scheme-3",
+            "link": "#ContactForm"
           }
         }
       },
