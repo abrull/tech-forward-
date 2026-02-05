@@ -6,7 +6,7 @@
         "caption": {
           "type": "caption",
           "settings": {
-            "caption": "Customer Success Stories",
+            "caption": "Customer Stories",
             "text_style": "subtitle",
             "text_size": "medium"
           }
@@ -14,14 +14,14 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Real results for real businesses",
+            "heading": "The receipts",
             "heading_size": "hxxl"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>Discover how we've helped companies across industries transform their operations, delight their customers, and accelerate their growth with AI and custom technology solutions.</p>"
+            "text": "<p>We don't just talk about results—we show them. Here's what happens when smart companies work with us.</p>"
           }
         }
       },
@@ -45,27 +45,27 @@
         "caption": {
           "type": "caption",
           "settings": {
-            "caption": "AI Automation — E-Commerce"
+            "caption": "AI Automation"
           }
         },
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "RetailCo: 80% faster customer response times",
+            "heading": "How Apex Logistics cut support costs by $500K",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>RetailCo was struggling with overwhelming customer service demand during peak seasons. We implemented an AI-powered customer service system that handles routine inquiries automatically while seamlessly escalating complex issues to human agents.</p>",
+            "text": "<p>Their support team was drowning. 200+ tickets a day, 4-hour response times, customers going to competitors. They needed help—fast.</p>",
             "text_style": "body"
           }
         },
         "text_2": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Results:</strong><br/>• 80% reduction in average response time<br/>• 45% decrease in support ticket volume<br/>• 32% improvement in customer satisfaction scores<br/>• $500K annual savings in support costs</p>",
+            "text": "<p><strong>What we built:</strong> AI assistant handling 70% of inquiries automatically. Smart routing for the rest. Full integration with their CRM.</p><p><strong>The results:</strong><br/>• Response time: 4 hours → 8 minutes<br/>• Support costs: down $500K/year<br/>• CSAT score: up 32 points</p>",
             "text_style": "body"
           }
         }
@@ -97,27 +97,27 @@
         "caption": {
           "type": "caption",
           "settings": {
-            "caption": "Web Development — Finance"
+            "caption": "Web Development"
           }
         },
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "FinanceFlow: 10x traffic capacity with zero downtime",
+            "heading": "Nova Finance went from crash-prone to bulletproof",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>FinanceFlow's legacy platform couldn't handle their rapid growth. We rebuilt their customer portal from the ground up using modern cloud architecture, delivering a blazing-fast experience that scales automatically with demand.</p>",
+            "text": "<p>Their customer portal crashed every time they hit 500 concurrent users. During busy periods, that happened daily. Customers were leaving. The team was panicking.</p>",
             "text_style": "body"
           }
         },
         "text_2": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Results:</strong><br/>• 10x increase in concurrent user capacity<br/>• 3-second average page load reduced to 0.4 seconds<br/>• 99.99% uptime since launch<br/>• 28% increase in customer engagement</p>",
+            "text": "<p><strong>What we built:</strong> Complete rebuild on modern cloud infrastructure. Auto-scaling, CDN, the works. Same features, 10x the capacity.</p><p><strong>The results:</strong><br/>• Concurrent users: 500 → 5,000+<br/>• Page load: 3.2s → 0.4s<br/>• Uptime: 99.99% for 18 months<br/>• Customer churn: down 23%</p>",
             "text_style": "body"
           }
         }
@@ -149,27 +149,27 @@
         "caption": {
           "type": "caption",
           "settings": {
-            "caption": "App Development — Healthcare"
+            "caption": "Mobile App"
           }
         },
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "MedTrack: Patient engagement app with 4.8-star rating",
+            "heading": "WellPath's app hit 50K users in 6 months",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>A healthcare startup needed a HIPAA-compliant mobile app to help patients manage their care plans. We delivered a user-friendly app that connects patients with providers, tracks medications, and sends smart reminders.</p>",
+            "text": "<p>A healthcare startup with a great idea and no app. They'd burned through two dev shops already—overbudget, delayed, and the UX was terrible. Third time's the charm.</p>",
             "text_style": "body"
           }
         },
         "text_2": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Results:</strong><br/>• 50,000+ active users in first 6 months<br/>• 4.8-star rating on App Store and Google Play<br/>• 67% improvement in medication adherence<br/>• Featured by Apple in \"Apps We Love\"</p>",
+            "text": "<p><strong>What we built:</strong> HIPAA-compliant iOS and Android app. Medication tracking, provider messaging, smart reminders. Clean UX that patients actually use.</p><p><strong>The results:</strong><br/>• 50K active users in 6 months<br/>• 4.8 stars on both app stores<br/>• Featured in \"Apps We Love\"<br/>• Medication adherence up 67%</p>",
             "text_style": "body"
           }
         }
@@ -201,27 +201,27 @@
         "caption": {
           "type": "caption",
           "settings": {
-            "caption": "Shopify Development — Fashion"
+            "caption": "E-Commerce"
           }
         },
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "StyleBrand: 156% increase in online revenue",
+            "heading": "Thread & Co doubled revenue in one year",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>A growing fashion brand was limited by their out-of-the-box Shopify theme. We created a custom theme with advanced product visualization, personalized recommendations, and seamless checkout experience.</p>",
+            "text": "<p>Fashion brand doing $2M/year on a clunky template. High cart abandonment, slow site, no personalization. They knew they were leaving money on the table.</p>",
             "text_style": "body"
           }
         },
         "text_2": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Results:</strong><br/>• 156% increase in online revenue year-over-year<br/>• 43% improvement in conversion rate<br/>• 62% reduction in cart abandonment<br/>• 2.1x increase in average order value</p>",
+            "text": "<p><strong>What we built:</strong> Custom Shopify theme with AI recommendations, one-click checkout, and a visual product builder that customers love.</p><p><strong>The results:</strong><br/>• Revenue: $2M → $4.3M in 12 months<br/>• Conversion rate: up 43%<br/>• Cart abandonment: down 62%<br/>• Average order: up 2.1x</p>",
             "text_style": "body"
           }
         }
@@ -253,8 +253,8 @@
         "testimonial1": {
           "type": "column",
           "settings": {
-            "title": "\"Transformed our operations\"",
-            "text": "<p>The AI solutions Tech Forward implemented have fundamentally changed how we work. Tasks that took hours now happen in seconds. I can't imagine going back.</p><p><strong>Jennifer Walsh</strong><br/>COO, RetailCo</p>",
+            "title": "\"Finally, an agency that delivers\"",
+            "text": "<p>Three previous dev shops. Endless delays. Broken promises. Tech Forward actually shipped—on time, on budget. I didn't know that was possible.</p><p><strong>Sarah Chen</strong><br/>CEO, WellPath</p>",
             "link_label": "",
             "link": ""
           }
@@ -262,8 +262,8 @@
         "testimonial2": {
           "type": "column",
           "settings": {
-            "title": "\"True technical partners\"",
-            "text": "<p>Most agencies just build what you ask for. Tech Forward challenged our assumptions, suggested better approaches, and delivered something far better than we imagined.</p><p><strong>David Kim</strong><br/>Founder, MedTrack</p>",
+            "title": "\"They told us no (and were right)\"",
+            "text": "<p>We wanted to build something complicated. They talked us out of it and suggested something simpler. Saved us six figures and it worked better. That's rare.</p><p><strong>Marcus Webb</strong><br/>CTO, Nova Finance</p>",
             "link_label": "",
             "link": ""
           }
@@ -271,8 +271,8 @@
         "testimonial3": {
           "type": "column",
           "settings": {
-            "title": "\"Worth every penny\"",
-            "text": "<p>The ROI on our investment was clear within three months. The e-commerce platform they built pays for itself many times over. Absolutely recommend.</p><p><strong>Maria Santos</strong><br/>CEO, StyleBrand</p>",
+            "title": "\"ROI in three months\"",
+            "text": "<p>The AI system paid for itself in 90 days. Now it's just printing money. Best investment we've made in five years.</p><p><strong>Jennifer Walsh</strong><br/>COO, Apex Logistics</p>",
             "link_label": "",
             "link": ""
           }
@@ -284,7 +284,7 @@
         "testimonial3"
       ],
       "settings": {
-        "title": "What our clients say",
+        "title": "Straight from our clients",
         "heading_size": "h1",
         "image_width": "third",
         "image_ratio": "adapt",
@@ -306,8 +306,8 @@
         "ind1": {
           "type": "column",
           "settings": {
-            "title": "E-Commerce & Retail",
-            "text": "<p>Custom storefronts, AI-powered personalization, inventory management, and omnichannel solutions for modern retail.</p>",
+            "title": "E-Commerce",
+            "text": "<p>Stores that sell. Custom Shopify builds, headless commerce, AI personalization. From $50K to $50M in annual revenue.</p>",
             "link_label": "",
             "link": ""
           }
@@ -315,8 +315,8 @@
         "ind2": {
           "type": "column",
           "settings": {
-            "title": "Financial Services",
-            "text": "<p>Secure fintech applications, automated compliance, fraud detection, and customer portals for banks and financial institutions.</p>",
+            "title": "Finance",
+            "text": "<p>Secure, compliant, fast. Customer portals, trading platforms, fintech startups. We understand the stakes.</p>",
             "link_label": "",
             "link": ""
           }
@@ -325,7 +325,7 @@
           "type": "column",
           "settings": {
             "title": "Healthcare",
-            "text": "<p>HIPAA-compliant patient apps, telemedicine platforms, clinical workflow automation, and healthcare analytics.</p>",
+            "text": "<p>HIPAA isn't optional. Patient apps, provider tools, clinical workflows. We build tech that heals.</p>",
             "link_label": "",
             "link": ""
           }
@@ -333,8 +333,8 @@
         "ind4": {
           "type": "column",
           "settings": {
-            "title": "SaaS & Technology",
-            "text": "<p>Product development, platform scaling, API integrations, and AI features for software companies at any stage.</p>",
+            "title": "SaaS",
+            "text": "<p>Ship faster, scale bigger. MVPs, feature builds, platform migrations. We've been in your shoes.</p>",
             "link_label": "",
             "link": ""
           }
@@ -347,7 +347,7 @@
         "ind4"
       ],
       "settings": {
-        "title": "Industries we serve",
+        "title": "Industries we know",
         "heading_size": "h1",
         "image_width": "third",
         "image_ratio": "adapt",
@@ -369,20 +369,20 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Ready to write your success story?",
+            "heading": "Want results like these?",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>Join the companies who have transformed their businesses with Tech Forward. Let's discuss how we can help you achieve similar results.</p>"
+            "text": "<p>Let's talk about what's possible for your business. No pitch deck, no pressure—just an honest conversation about how we can help.</p>"
           }
         },
         "buttons": {
           "type": "button",
           "settings": {
-            "button_label": "Start Your Project",
+            "button_label": "Start the Conversation",
             "button_link": "#ContactForm",
             "button_style_secondary": false,
             "button_label_2": "",
@@ -408,7 +408,7 @@
     "contact": {
       "type": "contact-form",
       "settings": {
-        "heading": "Let's discuss your project",
+        "heading": "Tell us about your challenge",
         "heading_size": "h1",
         "color_scheme": "scheme-1",
         "padding_top": 72,

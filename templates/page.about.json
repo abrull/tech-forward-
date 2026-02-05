@@ -14,14 +14,14 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "We build technology that moves businesses forward",
+            "heading": "We build tech that builds businesses",
             "heading_size": "hxxl"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>Tech Forward is a technology consulting firm specializing in AI implementation, custom web development, and application building for growth-focused companies.</p>"
+            "text": "<p>Not another agency. Not another consultancy. We're builders who happen to be good at business—and we only work on things that matter.</p>"
           }
         }
       },
@@ -45,21 +45,21 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Our Mission",
+            "heading": "Why we exist",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>We believe every business deserves access to transformative technology. Our mission is to bridge the gap between cutting-edge AI capabilities and practical business applications that deliver measurable results.</p>",
+            "text": "<p>Most tech projects fail. Not because the tech is hard—because the people building it don't understand the business. Or they overcomplicate everything. Or they disappear when things get tough.</p>",
             "text_style": "body"
           }
         },
         "text_2": {
           "type": "text",
           "settings": {
-            "text": "<p>We're not just developers—we're strategic partners who take the time to understand your business, identify high-impact opportunities, and deliver solutions that actually move the needle.</p>",
+            "text": "<p>We started Tech Forward because we got tired of watching that happen. Great companies with great ideas, getting burned by agencies who overpromise and underdeliver. We thought: what if we just... didn't do that?</p>",
             "text_style": "body"
           }
         }
@@ -90,8 +90,8 @@
         "value1": {
           "type": "column",
           "settings": {
-            "title": "Results Over Everything",
-            "text": "<p>We're laser-focused on delivering measurable business outcomes. Every project is evaluated by the real impact it creates—not just the technology we deploy.</p>",
+            "title": "Ship Things That Work",
+            "text": "<p>Working software beats perfect plans. We'd rather show you something real on Tuesday than talk about something theoretical until Friday.</p>",
             "link_label": "",
             "link": ""
           }
@@ -99,8 +99,8 @@
         "value2": {
           "type": "column",
           "settings": {
-            "title": "Radical Transparency",
-            "text": "<p>No black boxes, no surprises. We communicate clearly about timelines, costs, challenges, and progress. You'll always know exactly where your project stands.</p>",
+            "title": "Say The Hard Thing",
+            "text": "<p>If your idea won't work, we'll tell you. If we're behind schedule, you'll know. Surprises are for birthdays, not software projects.</p>",
             "link_label": "",
             "link": ""
           }
@@ -108,8 +108,8 @@
         "value3": {
           "type": "column",
           "settings": {
-            "title": "Continuous Learning",
-            "text": "<p>Technology evolves rapidly, and so do we. Our team constantly explores new tools, techniques, and best practices to deliver cutting-edge solutions.</p>",
+            "title": "Learn Constantly",
+            "text": "<p>Tech moves fast. We spend real time every week learning new tools, techniques, and approaches. Yesterday's best practices are tomorrow's technical debt.</p>",
             "link_label": "",
             "link": ""
           }
@@ -117,8 +117,8 @@
         "value4": {
           "type": "column",
           "settings": {
-            "title": "Partnership Mindset",
-            "text": "<p>We're invested in your long-term success, not just the current project. We build relationships that last and systems that scale as your business grows.</p>",
+            "title": "Own The Outcome",
+            "text": "<p>We don't disappear after launch. Your success is our success—literally. We build long-term relationships, not one-off projects.</p>",
             "link_label": "",
             "link": ""
           }
@@ -131,7 +131,7 @@
         "value4"
       ],
       "settings": {
-        "title": "Our Values",
+        "title": "How We Work",
         "heading_size": "h1",
         "image_width": "third",
         "image_ratio": "adapt",
@@ -153,28 +153,28 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Our Approach",
+            "heading": "Our approach is boring (on purpose)",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>We follow a proven methodology that balances speed with quality. Our agile approach means you'll see working software early and often, with plenty of opportunities to provide feedback and steer the direction.</p>",
+            "text": "<p>No \"proprietary methodologies.\" No buzzword bingo. Just a straightforward process that's worked for 47 projects in a row:</p>",
             "text_style": "body"
           }
         },
         "text_2": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Discovery First:</strong> Deep understanding before building<br/><strong>Iterative Development:</strong> Working software in weeks, not months<br/><strong>Built for Scale:</strong> Architecture that grows with you<br/><strong>Knowledge Transfer:</strong> Your team learns alongside us</p>",
+            "text": "<p><strong>1. Understand first</strong> — We dig into your business before writing any code<br/><strong>2. Build in weeks</strong> — Working software, fast, with regular check-ins<br/><strong>3. Launch and learn</strong> — Ship it, measure it, improve it<br/><strong>4. Scale what works</strong> — Double down on wins, cut what doesn't</p>",
             "text_style": "body"
           }
         },
         "button": {
           "type": "button",
           "settings": {
-            "button_label": "See How We Work",
+            "button_label": "See Our Work",
             "button_link": "/pages/customer-stories",
             "button_style_secondary": false
           }
@@ -208,7 +208,7 @@
           "type": "column",
           "settings": {
             "title": "AI & Machine Learning",
-            "text": "<p>GPT-4, Claude, LangChain, custom ML models, computer vision, natural language processing, and predictive analytics.</p>",
+            "text": "<p>LLMs, computer vision, NLP, predictive models. We've shipped 47 AI systems that are running in production right now.</p>",
             "link_label": "",
             "link": ""
           }
@@ -216,8 +216,8 @@
         "exp2": {
           "type": "column",
           "settings": {
-            "title": "Web Technologies",
-            "text": "<p>React, Next.js, Vue.js, Node.js, Python, Ruby on Rails, and modern JavaScript/TypeScript development.</p>",
+            "title": "Web Development",
+            "text": "<p>React, Next.js, Node.js, Python. Fast sites that rank well and convert visitors into customers.</p>",
             "link_label": "",
             "link": ""
           }
@@ -225,8 +225,8 @@
         "exp3": {
           "type": "column",
           "settings": {
-            "title": "E-Commerce Platforms",
-            "text": "<p>Shopify, Shopify Plus, Hydrogen, headless commerce, custom storefronts, and omnichannel solutions.</p>",
+            "title": "E-Commerce",
+            "text": "<p>Shopify experts. Custom themes, apps, headless builds. Stores doing $50K/month to $50M/year.</p>",
             "link_label": "",
             "link": ""
           }
@@ -234,8 +234,8 @@
         "exp4": {
           "type": "column",
           "settings": {
-            "title": "Cloud & Infrastructure",
-            "text": "<p>AWS, Google Cloud, Azure, Vercel, serverless architecture, DevOps, and CI/CD pipelines.</p>",
+            "title": "Cloud & DevOps",
+            "text": "<p>AWS, GCP, Azure. Infrastructure that scales automatically and costs stay predictable.</p>",
             "link_label": "",
             "link": ""
           }
@@ -243,8 +243,8 @@
         "exp5": {
           "type": "column",
           "settings": {
-            "title": "Mobile Development",
-            "text": "<p>React Native, Flutter, iOS, Android, progressive web apps, and cross-platform solutions.</p>",
+            "title": "Mobile Apps",
+            "text": "<p>React Native, Flutter. One codebase, both app stores. Apps that people actually want to use.</p>",
             "link_label": "",
             "link": ""
           }
@@ -253,7 +253,7 @@
           "type": "column",
           "settings": {
             "title": "Data & Analytics",
-            "text": "<p>Data pipelines, business intelligence, dashboards, data warehousing, and real-time analytics.</p>",
+            "text": "<p>Pipelines, dashboards, real-time analytics. Turn your data into decisions.</p>",
             "link_label": "",
             "link": ""
           }
@@ -268,7 +268,7 @@
         "exp6"
       ],
       "settings": {
-        "title": "Our Technical Expertise",
+        "title": "What We're Good At",
         "heading_size": "h1",
         "image_width": "third",
         "image_ratio": "adapt",
@@ -290,14 +290,14 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Ready to work together?",
+            "heading": "Ready to talk?",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>Let's discuss how we can help transform your business with AI and custom technology solutions.</p>"
+            "text": "<p>No sales pitch. No pressure. Just a conversation about what you're trying to build and whether we can help.</p>"
           }
         },
         "buttons": {
@@ -306,7 +306,7 @@
             "button_label": "Get in Touch",
             "button_link": "#ContactForm",
             "button_style_secondary": false,
-            "button_label_2": "View Our Work",
+            "button_label_2": "See Our Work",
             "button_link_2": "/pages/customer-stories",
             "button_style_secondary_2": true
           }

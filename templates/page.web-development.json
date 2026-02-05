@@ -6,7 +6,7 @@
         "caption": {
           "type": "caption",
           "settings": {
-            "caption": "Web Development Services",
+            "caption": "Web Development",
             "text_style": "subtitle",
             "text_size": "medium"
           }
@@ -14,14 +14,14 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Websites that drive growth and convert visitors",
+            "heading": "Websites that make money, not excuses",
             "heading_size": "hxxl"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>From high-converting e-commerce stores to sophisticated web applications, we build digital experiences that combine stunning design with powerful functionality.</p>"
+            "text": "<p>Fast, beautiful, and built to convert. No template garbage. No endless revisions. Just sites that load quick and turn visitors into customers.</p>"
           }
         },
         "buttons": {
@@ -30,7 +30,7 @@
             "button_label": "Start Your Project",
             "button_link": "#ContactForm",
             "button_style_secondary": false,
-            "button_label_2": "View Our Portfolio",
+            "button_label_2": "See Our Work",
             "button_link_2": "/pages/customer-stories",
             "button_style_secondary_2": true
           }
@@ -57,8 +57,8 @@
         "shopify": {
           "type": "column",
           "settings": {
-            "title": "Shopify Development",
-            "text": "<p>Custom Shopify themes, apps, and integrations that elevate your e-commerce business. We're Shopify experts who understand what it takes to drive sales.</p>",
+            "title": "Shopify & E-Commerce",
+            "text": "<p>Custom stores that sell. Not just pretty—optimized for conversions, fast checkouts, and repeat customers. We've built stores doing $50K/month and $50M/year.</p>",
             "link_label": "",
             "link": ""
           }
@@ -66,8 +66,8 @@
         "custom": {
           "type": "column",
           "settings": {
-            "title": "Custom Web Applications",
-            "text": "<p>Full-stack development for complex business needs. We build scalable, secure web applications using React, Next.js, Node.js, and modern cloud infrastructure.</p>",
+            "title": "Custom Web Apps",
+            "text": "<p>When off-the-shelf doesn't cut it. Dashboards, portals, internal tools, SaaS products—built from scratch to do exactly what you need.</p>",
             "link_label": "",
             "link": ""
           }
@@ -75,8 +75,8 @@
         "headless": {
           "type": "column",
           "settings": {
-            "title": "Headless Commerce",
-            "text": "<p>Blazing-fast storefronts with unlimited flexibility. We implement headless architectures that combine the best CMS, commerce, and front-end technologies.</p>",
+            "title": "Headless & Jamstack",
+            "text": "<p>Blazing fast sites with unlimited flexibility. Next.js, Remix, Hydrogen—we use modern architecture for sites that load in milliseconds.</p>",
             "link_label": "",
             "link": ""
           }
@@ -84,8 +84,8 @@
         "migration": {
           "type": "column",
           "settings": {
-            "title": "Platform Migrations",
-            "text": "<p>Seamless migration from legacy platforms to modern solutions. We preserve your SEO, data integrity, and customer experience throughout the transition.</p>",
+            "title": "Platform Migration",
+            "text": "<p>Moving from WordPress, Magento, or custom legacy? We migrate everything—data, SEO, customers—without breaking what works.</p>",
             "link_label": "",
             "link": ""
           }
@@ -98,7 +98,7 @@
         "migration"
       ],
       "settings": {
-        "title": "Web Development Services",
+        "title": "What We Build",
         "heading_size": "h1",
         "image_width": "third",
         "image_ratio": "adapt",
@@ -120,28 +120,28 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Modern technology, proven results",
+            "heading": "Tech that performs",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>We use cutting-edge technologies and best practices to build websites that are fast, secure, and built to scale. Every project is optimized for performance and SEO from the ground up.</p>",
+            "text": "<p>We use tools built for speed and scale. No bloated plugins, no page builders that crawl. Just clean code that loads fast and ranks well.</p>",
             "text_style": "body"
           }
         },
         "text_2": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Front-end:</strong> React, Next.js, Vue.js, Tailwind CSS<br/><strong>Back-end:</strong> Node.js, Python, Ruby on Rails<br/><strong>E-commerce:</strong> Shopify, Shopify Plus, Hydrogen<br/><strong>Infrastructure:</strong> AWS, Vercel, Cloudflare</p>",
+            "text": "<p><strong>Frontend:</strong> React, Next.js, Vue, Tailwind<br/><strong>Backend:</strong> Node.js, Python, Go<br/><strong>Commerce:</strong> Shopify, Hydrogen, Medusa<br/><strong>Hosting:</strong> Vercel, AWS, Cloudflare</p>",
             "text_style": "body"
           }
         },
         "button": {
           "type": "button",
           "settings": {
-            "button_label": "Discuss Your Project",
+            "button_label": "Talk Tech With Us",
             "button_link": "#ContactForm",
             "button_style_secondary": false
           }
@@ -174,8 +174,8 @@
         "feature1": {
           "type": "column",
           "settings": {
-            "title": "Performance Optimized",
-            "text": "<p>Sub-second load times, Core Web Vitals optimization, and mobile-first design ensure your site ranks well and converts better.</p>",
+            "title": "Sub-Second Loads",
+            "text": "<p>Every 100ms of delay costs conversions. Our sites score 90+ on Lighthouse. Your competitors' don't.</p>",
             "link_label": "",
             "link": ""
           }
@@ -183,8 +183,8 @@
         "feature2": {
           "type": "column",
           "settings": {
-            "title": "SEO Built-In",
-            "text": "<p>Technical SEO best practices from the start—structured data, semantic HTML, optimized meta tags, and search-friendly architecture.</p>",
+            "title": "SEO From Day One",
+            "text": "<p>Not an afterthought. Technical SEO baked into architecture—structured data, semantic HTML, proper indexing.</p>",
             "link_label": "",
             "link": ""
           }
@@ -192,8 +192,8 @@
         "feature3": {
           "type": "column",
           "settings": {
-            "title": "Conversion Focused",
-            "text": "<p>Every design decision is guided by data and UX best practices. We build sites that turn visitors into customers and customers into advocates.</p>",
+            "title": "Mobile-First Always",
+            "text": "<p>60% of traffic is mobile. We design for thumbs first, then scale up. Responsive isn't enough—it needs to feel native.</p>",
             "link_label": "",
             "link": ""
           }
@@ -202,7 +202,7 @@
           "type": "column",
           "settings": {
             "title": "Accessible & Inclusive",
-            "text": "<p>WCAG-compliant websites that work for everyone. Accessibility isn't an afterthought—it's built into our development process.</p>",
+            "text": "<p>WCAG compliance isn't optional. We build for everyone—screen readers, keyboard navigation, color contrast. It's the law, and it's right.</p>",
             "link_label": "",
             "link": ""
           }
@@ -210,8 +210,8 @@
         "feature5": {
           "type": "column",
           "settings": {
-            "title": "Secure by Design",
-            "text": "<p>Enterprise-grade security practices protect your business and customer data. SSL, secure authentication, and regular security audits.</p>",
+            "title": "Secure By Default",
+            "text": "<p>SSL everywhere, secure authentication, input validation. We don't ship vulnerabilities. Your customer data stays safe.</p>",
             "link_label": "",
             "link": ""
           }
@@ -219,8 +219,8 @@
         "feature6": {
           "type": "column",
           "settings": {
-            "title": "Scalable Architecture",
-            "text": "<p>Built to handle traffic spikes and business growth. From startup to enterprise, our solutions scale with your success.</p>",
+            "title": "Built To Scale",
+            "text": "<p>Traffic spike? No sweat. Our architecture handles growth—from launch day to your biggest sale ever.</p>",
             "link_label": "",
             "link": ""
           }
@@ -235,7 +235,7 @@
         "feature6"
       ],
       "settings": {
-        "title": "Built for success",
+        "title": "The Non-Negotiables",
         "heading_size": "h1",
         "image_width": "third",
         "image_ratio": "adapt",
@@ -257,36 +257,36 @@
         "step1": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Discovery & Strategy",
+            "heading": "Discovery Call",
             "icon": "clipboard",
-            "row_content": "<p>We start by understanding your business goals, target audience, and competitive landscape. This informs our strategy for design, functionality, and technical architecture.</p>",
+            "row_content": "<p>30 minutes to understand your goals, audience, and constraints. We'll tell you honestly what's possible and what it'll take.</p>",
             "page": ""
           }
         },
         "step2": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Design & Prototyping",
+            "heading": "Design Sprint",
             "icon": "pencil",
-            "row_content": "<p>Our designers create stunning, conversion-optimized layouts. You'll review wireframes and high-fidelity mockups before any development begins.</p>",
+            "row_content": "<p>Wireframes in week one, high-fidelity designs in week two. You see exactly what you're getting before we write any code.</p>",
             "page": ""
           }
         },
         "step3": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Development",
+            "heading": "Build Phase",
             "icon": "check_mark",
-            "row_content": "<p>Our engineers bring designs to life with clean, maintainable code. Regular demos keep you informed and involved throughout the build process.</p>",
+            "row_content": "<p>Weekly demos, not monthly surprises. You'll see progress every Friday and can course-correct before we go too far.</p>",
             "page": ""
           }
         },
         "step4": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Testing & QA",
+            "heading": "QA & Polish",
             "icon": "eye",
-            "row_content": "<p>Rigorous testing across devices and browsers ensures flawless performance. We test functionality, performance, security, and accessibility.</p>",
+            "row_content": "<p>Every browser, every device. We break things so your users don't. Performance testing, security audit, accessibility check.</p>",
             "page": ""
           }
         },
@@ -295,7 +295,7 @@
           "settings": {
             "heading": "Launch & Support",
             "icon": "truck",
-            "row_content": "<p>Smooth deployment with minimal downtime. Post-launch, we provide training, documentation, and ongoing support to ensure your success.</p>",
+            "row_content": "<p>Smooth deployment, zero downtime. Training for your team, documentation for the future, and 30 days of bug fixes included.</p>",
             "page": ""
           }
         }
@@ -308,8 +308,8 @@
         "step5"
       ],
       "settings": {
-        "caption": "Our Development Process",
-        "heading": "From concept to launch",
+        "caption": "How We Work",
+        "heading": "Predictable process, predictable results",
         "heading_size": "h1",
         "heading_alignment": "center",
         "layout": "none",
@@ -329,20 +329,20 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Ready to build something amazing?",
+            "heading": "Let's build something fast",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>Let's discuss your web project. Whether you need a new site, a redesign, or custom development, we're here to help you succeed online.</p>"
+            "text": "<p>Free estimate, honest timeline, no surprises. Tell us what you need and we'll tell you exactly how we'd build it.</p>"
           }
         },
         "buttons": {
           "type": "button",
           "settings": {
-            "button_label": "Start Your Project",
+            "button_label": "Get Your Estimate",
             "button_link": "#ContactForm",
             "button_style_secondary": false,
             "button_label_2": "",
@@ -368,7 +368,7 @@
     "contact": {
       "type": "contact-form",
       "settings": {
-        "heading": "Get a free project estimate",
+        "heading": "Describe your project",
         "heading_size": "h1",
         "color_scheme": "scheme-1",
         "padding_top": 72,
