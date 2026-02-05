@@ -6,7 +6,7 @@
         "caption": {
           "type": "caption",
           "settings": {
-            "caption": "AI Implementation Services",
+            "caption": "AI Services",
             "text_style": "subtitle",
             "text_size": "medium"
           }
@@ -14,23 +14,23 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Harness the power of AI to transform your business",
+            "heading": "AI that actually works for your business",
             "heading_size": "hxxl"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>From intelligent chatbots to predictive analytics, we help you implement AI solutions that automate workflows, enhance decision-making, and create competitive advantages.</p>"
+            "text": "<p>Not another chatbot that frustrates customers. We build AI systems that save time, cut costs, and make your team look like geniuses.</p>"
           }
         },
         "buttons": {
           "type": "button",
           "settings": {
-            "button_label": "Get Started",
+            "button_label": "Let's Talk AI",
             "button_link": "#ContactForm",
             "button_style_secondary": false,
-            "button_label_2": "View Case Studies",
+            "button_label_2": "See It In Action",
             "button_link_2": "/pages/customer-stories",
             "button_style_secondary_2": true
           }
@@ -51,54 +51,54 @@
         "padding_bottom": 100
       }
     },
-    "services": {
+    "what-we-do": {
       "type": "multicolumn",
       "blocks": {
-        "chatbots": {
-          "type": "column",
-          "settings": {
-            "title": "AI Chatbots & Assistants",
-            "text": "<p>Deploy intelligent conversational AI that handles customer inquiries 24/7, qualifies leads, and provides personalized support—reducing response times by up to 80%.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
         "automation": {
           "type": "column",
           "settings": {
             "title": "Workflow Automation",
-            "text": "<p>Eliminate repetitive tasks with AI-powered automation. From document processing to data entry, we build systems that work tirelessly so your team can focus on high-value work.</p>",
+            "text": "<p>That thing your team does 50 times a day? We'll make it happen automatically. Data entry, email sorting, report generation—gone. Your people focus on work that matters.</p>",
             "link_label": "",
             "link": ""
           }
         },
-        "analytics": {
+        "chatbots": {
           "type": "column",
           "settings": {
-            "title": "Predictive Analytics",
-            "text": "<p>Make data-driven decisions with AI models that forecast trends, identify opportunities, and help you stay ahead of the competition with actionable insights.</p>",
+            "title": "Smart Assistants",
+            "text": "<p>Chatbots that actually help. They understand context, handle edge cases, and know when to loop in a human. Your customers won't know it's AI (until you tell them).</p>",
             "link_label": "",
             "link": ""
           }
         },
-        "personalization": {
+        "analysis": {
           "type": "column",
           "settings": {
-            "title": "Personalization Engines",
-            "text": "<p>Deliver tailored experiences at scale. Our AI-driven personalization increases engagement, conversion rates, and customer lifetime value across all touchpoints.</p>",
+            "title": "Data Intelligence",
+            "text": "<p>Turn your messy data into clear answers. We build systems that spot patterns, predict trends, and surface insights you'd never find manually. Decisions get easier.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "integration": {
+          "type": "column",
+          "settings": {
+            "title": "AI Integration",
+            "text": "<p>Already have systems you love? We plug AI into them. Salesforce, HubSpot, Slack, your custom tools—everything plays nice together.</p>",
             "link_label": "",
             "link": ""
           }
         }
       },
       "block_order": [
-        "chatbots",
         "automation",
-        "analytics",
-        "personalization"
+        "chatbots",
+        "analysis",
+        "integration"
       ],
       "settings": {
-        "title": "AI Solutions We Deliver",
+        "title": "What We Build",
         "heading_size": "h1",
         "image_width": "third",
         "image_ratio": "adapt",
@@ -114,35 +114,35 @@
         "padding_bottom": 72
       }
     },
-    "features": {
+    "difference": {
       "type": "image-with-text",
       "blocks": {
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Built on leading AI platforms",
+            "heading": "AI without the BS",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>We leverage the most powerful AI technologies available—including OpenAI GPT-4, Anthropic Claude, LangChain, and custom machine learning models—to deliver solutions tailored to your unique needs.</p>",
+            "text": "<p>Most AI projects fail. Not because the tech is bad—because the approach is wrong. Vendors sell you a hammer and call everything a nail. We start with your actual problems.</p>",
             "text_style": "body"
           }
         },
         "text_2": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>OpenAI & GPT Integration</strong> — Cutting-edge language models<br/><strong>Custom ML Models</strong> — Purpose-built for your data<br/><strong>LangChain & RAG</strong> — Knowledge-powered applications<br/><strong>Computer Vision</strong> — Image and video analysis</p>",
+            "text": "<p>We don't do proof-of-concepts that never ship. We don't recommend AI when a spreadsheet would work. We build things that go live, get used, and deliver ROI you can measure.</p>",
             "text_style": "body"
           }
         },
         "button": {
           "type": "button",
           "settings": {
-            "button_label": "Discuss Your Project",
-            "button_link": "#ContactForm",
+            "button_label": "See Our Results",
+            "button_link": "/pages/customer-stories",
             "button_style_secondary": false
           }
         }
@@ -156,7 +156,7 @@
       "settings": {
         "height": "adapt",
         "desktop_image_width": "medium",
-        "layout": "image_first",
+        "layout": "text_first",
         "desktop_content_position": "middle",
         "desktop_content_alignment": "left",
         "content_layout": "no-overlap",
@@ -168,74 +168,74 @@
         "padding_bottom": 72
       }
     },
-    "benefits": {
+    "tech": {
       "type": "multicolumn",
       "blocks": {
-        "benefit1": {
+        "llm": {
           "type": "column",
           "settings": {
-            "title": "Reduce Operational Costs",
-            "text": "<p>Automate repetitive tasks and processes to significantly cut labor costs while improving accuracy and consistency across your operations.</p>",
+            "title": "Large Language Models",
+            "text": "<p>GPT-4, Claude, Llama—we know them all. We pick the right model for your use case, fine-tune when needed, and build guardrails so nothing goes sideways.</p>",
             "link_label": "",
             "link": ""
           }
         },
-        "benefit2": {
+        "vision": {
           "type": "column",
           "settings": {
-            "title": "Scale Without Limits",
-            "text": "<p>AI systems handle increased workload without proportional cost increases, allowing you to scale operations efficiently as your business grows.</p>",
+            "title": "Computer Vision",
+            "text": "<p>Machines that see. Quality inspection, document processing, inventory tracking—if it involves images or video, we can teach AI to understand it.</p>",
             "link_label": "",
             "link": ""
           }
         },
-        "benefit3": {
+        "nlp": {
           "type": "column",
           "settings": {
-            "title": "24/7 Availability",
-            "text": "<p>Unlike human workers, AI systems never sleep. Provide round-the-clock service, support, and processing without overtime costs.</p>",
+            "title": "Language Processing",
+            "text": "<p>Sentiment analysis, entity extraction, summarization, translation. We turn unstructured text into structured data your systems can use.</p>",
             "link_label": "",
             "link": ""
           }
         },
-        "benefit4": {
+        "ml": {
           "type": "column",
           "settings": {
-            "title": "Data-Driven Decisions",
-            "text": "<p>Leverage AI analytics to uncover patterns and insights hidden in your data, enabling smarter strategic decisions backed by evidence.</p>",
+            "title": "Predictive Models",
+            "text": "<p>Forecast demand. Score leads. Detect fraud. We build custom ML models trained on your data that get smarter over time.</p>",
             "link_label": "",
             "link": ""
           }
         },
-        "benefit5": {
+        "rag": {
           "type": "column",
           "settings": {
-            "title": "Enhanced Customer Experience",
-            "text": "<p>Deliver personalized, instant responses and recommendations that delight customers and build lasting loyalty.</p>",
+            "title": "RAG Systems",
+            "text": "<p>AI that knows your business. We build retrieval systems that let LLMs answer questions using your docs, knowledge base, and internal data.</p>",
             "link_label": "",
             "link": ""
           }
         },
-        "benefit6": {
+        "agents": {
           "type": "column",
           "settings": {
-            "title": "Competitive Advantage",
-            "text": "<p>Stay ahead of competitors by adopting AI early. Those who embrace AI now will define their industries for years to come.</p>",
+            "title": "AI Agents",
+            "text": "<p>Autonomous systems that take action. Research, scheduling, data gathering—agents that work while you sleep.</p>",
             "link_label": "",
             "link": ""
           }
         }
       },
       "block_order": [
-        "benefit1",
-        "benefit2",
-        "benefit3",
-        "benefit4",
-        "benefit5",
-        "benefit6"
+        "llm",
+        "vision",
+        "nlp",
+        "ml",
+        "rag",
+        "agents"
       ],
       "settings": {
-        "title": "Why Invest in AI?",
+        "title": "The Tech Stack",
         "heading_size": "h1",
         "image_width": "third",
         "image_ratio": "adapt",
@@ -257,45 +257,45 @@
         "step1": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "AI Opportunity Assessment",
+            "heading": "Week 1: Discovery",
             "icon": "clipboard",
-            "row_content": "<p>We analyze your business processes, data assets, and goals to identify the highest-impact AI opportunities. You'll receive a detailed report with ROI projections and implementation recommendations.</p>",
+            "row_content": "<p>We shadow your team, audit your data, and find the opportunities. No generic playbooks—we map AI to your specific workflows and pain points.</p>",
             "page": ""
           }
         },
         "step2": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Solution Design & Prototyping",
+            "heading": "Week 2: Prototype",
             "icon": "pencil",
-            "row_content": "<p>Our team designs the optimal AI architecture and creates working prototypes to validate the approach. You'll see tangible results before committing to full development.</p>",
+            "row_content": "<p>Working prototype, not a slide deck. You'll see AI handling real tasks with your actual data. We iterate fast based on what works.</p>",
             "page": ""
           }
         },
         "step3": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Development & Training",
+            "heading": "Weeks 3-4: Build",
             "icon": "check_mark",
-            "row_content": "<p>We build your AI solution with rigorous testing and train models on your specific data. Security and privacy are built in from day one.</p>",
+            "row_content": "<p>Production-grade development. Error handling, edge cases, security, integrations. We build it right so it works reliably at scale.</p>",
             "page": ""
           }
         },
         "step4": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Integration & Deployment",
+            "heading": "Week 5: Deploy",
             "icon": "truck",
-            "row_content": "<p>Seamless integration with your existing systems and workflows. We handle deployment, monitoring setup, and comprehensive team training.</p>",
+            "row_content": "<p>Go live with monitoring, alerts, and support. We train your team, document everything, and stick around until you're confident.</p>",
             "page": ""
           }
         },
         "step5": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Continuous Improvement",
+            "heading": "Ongoing: Optimize",
             "icon": "star",
-            "row_content": "<p>AI gets better with feedback. We continuously monitor performance, refine models, and optimize your system to deliver increasing value over time.</p>",
+            "row_content": "<p>AI gets better with feedback. We monitor performance, retrain models, and continuously improve. Your system evolves with your business.</p>",
             "page": ""
           }
         }
@@ -308,8 +308,8 @@
         "step5"
       ],
       "settings": {
-        "caption": "Our AI Implementation Process",
-        "heading": "From concept to production in weeks",
+        "caption": "How It Works",
+        "heading": "From zero to production in 5 weeks",
         "heading_size": "h1",
         "heading_alignment": "center",
         "layout": "none",
@@ -329,20 +329,20 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Ready to unlock AI for your business?",
+            "heading": "Ready to put AI to work?",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>Book a free AI opportunity assessment with our team. We'll identify the best AI use cases for your business and provide a clear path to implementation.</p>"
+            "text": "<p>Free consultation. We'll look at your workflows, identify quick wins, and tell you honestly if AI is the right solution. No pitch deck, just straight talk.</p>"
           }
         },
         "buttons": {
           "type": "button",
           "settings": {
-            "button_label": "Book Your Assessment",
+            "button_label": "Book a Call",
             "button_link": "#ContactForm",
             "button_style_secondary": false,
             "button_label_2": "",
@@ -368,7 +368,7 @@
     "contact": {
       "type": "contact-form",
       "settings": {
-        "heading": "Let's discuss your AI project",
+        "heading": "Tell us what's slowing you down",
         "heading_size": "h1",
         "color_scheme": "scheme-1",
         "padding_top": 72,
@@ -378,9 +378,9 @@
   },
   "order": [
     "hero",
-    "services",
-    "features",
-    "benefits",
+    "what-we-do",
+    "difference",
+    "tech",
     "process",
     "cta",
     "contact"
